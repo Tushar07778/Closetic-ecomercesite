@@ -1,0 +1,8 @@
+{
+  "name": "Closétic Premium Store",
+  "description": "A luxury e-commerce experience featuring an AI-powered personal stylist and premium product catalog.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
